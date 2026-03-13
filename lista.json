@@ -1,0 +1,171 @@
+{
+  "bancos": [
+    {
+      "id": 1,
+      "nombre": "Banco Popular",
+      "ciudad": "Santo Domingo",
+      "telefono": "+1-809-689-1000",
+      "email": "info@bancopropular.com",
+      "personas": [
+        {
+          "id": 1,
+          "nombre": "Luis Castillo",
+          "cargo": "Gerente General",
+          "email": "luis.castillo@bancopropular.com"
+        },
+        {
+          "id": 2,
+          "nombre": "Carla Fernandez",
+          "cargo": "Directora Financiera",
+          "email": "carla.fernandez@bancopropular.com"
+        },
+        {
+          "id": 3,
+          "nombre": "Andres Mejia",
+          "cargo": "Asesor de Inversiones",
+          "email": "andres.mejia@bancopropular.com"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "BanReservas",
+      "ciudad": "Santo Domingo",
+      "telefono": "+1-809-540-2000",
+      "email": "contacto@banreservas.com",
+      "personas": [
+        {
+          "id": 1,
+          "nombre": "Fernando Diaz",
+          "cargo": "Presidente",
+          "email": "fernando.diaz@banreservas.com"
+        },
+        {
+          "id": 2,
+          "nombre": "Patricia Herrera",
+          "cargo": "Vicepresidenta",
+          "email": "patricia.herrera@banreservas.com"
+        },
+        {
+          "id": 3,
+          "nombre": "Eduardo Santana",
+          "cargo": "Director de Operaciones",
+          "email": "eduardo.santana@banreservas.com"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Scotiabank",
+      "ciudad": "Santo Domingo",
+      "telefono": "+1-809-544-0600",
+      "email": "info@scotiabank.com.do",
+      "personas": [
+        {
+          "id": 1,
+          "nombre": "Ricardo Paredes",
+          "cargo": "Gerente Regional",
+          "email": "ricardo.paredes@scotiabank.com.do"
+        },
+        {
+          "id": 2,
+          "nombre": "Daniela Vargas",
+          "cargo": "Ejecutiva de Cuenta",
+          "email": "daniela.vargas@scotiabank.com.do"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "BAGRICOLA",
+      "ciudad": "Santiago",
+      "telefono": "+1-809-241-8211",
+      "email": "info@bagricola.com.do",
+      "personas": [
+        {
+          "id": 1,
+          "nombre": "Raul Mendoza",
+          "cargo": "Gerente General",
+          "email": "raul.mendoza@bagricola.com.do"
+        },
+        {
+          "id": 2,
+          "nombre": "Laura Peralta",
+          "cargo": "Jefa de Creditos",
+          "email": "laura.peralta@bagricola.com.do"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Banco Progreso",
+      "ciudad": "La Romana",
+      "telefono": "+1-809-813-8000",
+      "email": "contacto@bancoprogreso.com.do",
+      "personas": [
+        {
+          "id": 1,
+          "nombre": "Javier Ortega",
+          "cargo": "Director Ejecutivo",
+          "email": "javier.ortega@bancoprogreso.com.do"
+        },
+        {
+          "id": 2,
+          "nombre": "Natalia Rojas",
+          "cargo": "Subdirectora",
+          "email": "natalia.rojas@bancoprogreso.com.do"
+        },
+        {
+          "id": 3,
+          "nombre": "Sergio Campos",
+          "cargo": "Asesor Comercial",
+          "email": "sergio.campos@bancoprogreso.com.do"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Banco Caribe",
+      "ciudad": "Santiago",
+      "telefono": "809-555-0000",
+      "email": "info@bancocaribe.com",
+      "personas": [
+        {
+          "id": 1,
+          "nombre:": "chrismardin",
+          "cargo": "Nose",
+          "email": "chrimsardin1234@gmail.com"
+        },
+        {
+          "id": 2,
+          "nombre": "modificado",
+          "cargo": "Cajero",
+          "email": "pedro@bancocaribe.com"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "Banco Nuevo",
+      "ciudad": "Santiago",
+      "telefono": "8095550000",
+      "email": "info@banco.com",
+      "personas": []
+    },
+    {
+      "id": 8,
+      "nombre": "Banco loquesea",
+      "ciudad": "nose",
+      "telefono": "nose",
+      "email": "nose",
+      "personas": [
+        {
+          "id": 1,
+          "nombre": "modificado",
+          "cargo": "Cajero",
+          "email": "pedro@bancocaribe.com"
+        }
+      ]
+    }
+  ]
+}
